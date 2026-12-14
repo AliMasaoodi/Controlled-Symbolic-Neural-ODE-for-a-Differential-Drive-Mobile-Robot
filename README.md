@@ -1,6 +1,7 @@
 # Controlled Symbolic Neural ODE for Differential-Drive Mobile Robot Dynamics
 
 **Differential equation discovery · Equation Learner (EQL) · Neural ODEs · Lipschitz analysis**
+
 $$
 \color{#2986CC}{\textbf{Prepared By:}}\quad
 \textbf{Ali Abdul-Hussein Mohammed}
@@ -10,6 +11,7 @@ $$
 \color{#2E8B57}{\textbf{Supervisor:}}\quad
 \textbf{Ahmed Abdulhadi Al-Moadhen}
 $$
+
 ![Python](https://img.shields.io/badge/Python-3-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-Neural%20ODE-EE4C2C)
 ![SymPy](https://img.shields.io/badge/SymPy-Symbolic%20Equations-3B5526)
