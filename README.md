@@ -8,7 +8,7 @@ $$
 $$
 
 $$
-\color{#2E8B57}{\textbf{Supervisor:}}\quad
+\color{#2E8B57}{\textbf{Supervised By:}}\quad
 \textbf{Ahmed Abdulhadi Al-Moadhen}
 $$
 
