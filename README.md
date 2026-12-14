@@ -8,6 +8,16 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-Research%20Notebook-F37626)
 ![Results](https://img.shields.io/badge/Results-Preliminary%20smoke%20run-lightgrey)
 
+$$
+\Large\color{#2986CC}{\textbf{Prepared By:}}\quad
+\textbf{Ali Abdul-Hussein Mohammed}
+$$
+
+$$
+\Large\color{#2E8B57}{\textbf{Supervisor:}}\quad
+\textbf{Ahmed Abdulhadi Al-Moadhen}
+$$
+
 ## 1. Overview
 
 This research project investigates **data-driven discovery of explicit continuous-time differential equations** governing the wheel-speed dynamics of a two-wheel differential-drive mobile robot. Given measured motor voltages and angular wheel velocities, the objective is to identify an interpretable, controlled dynamical model that can predict the robot's wheel speeds over time without requiring measured angular accelerations for training.
